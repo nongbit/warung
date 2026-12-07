@@ -1,0 +1,68 @@
+# ============================================
+# Lazarus / Free Pascal
+# ============================================
+# Compiler-generated binaries (safe to delete)
+*.exe
+*.dll
+*.so
+*.dylib
+*.lrs
+*.res
+*.compiled
+*.dbg
+*.ppu
+*.o
+*.or
+*.a
+*.rst
+*.rsj
+*.lrt
+
+# Lazarus local/session files (user-specific)
+*.lps
+
+# Lazarus backups and unit output folders
+backup/
+*.bak
+lib/
+
+# Application bundle for macOS
+*.app/
+
+# ============================================
+# MariaDB / MySQL data files
+# ============================================
+*.frm
+*.MYD
+*.MYI
+*.ibd
+
+# ============================================
+# IDE / Editor
+# ============================================
+# Lazarus project session (already covered by *.lps, but explicit)
+*.lps
+# Delphi/ Lazarus local config
+*.cfg
+*.local
+__history/
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains IDEs (IntelliJ, etc.)
+.idea/
+*.iml
+
+# ============================================
+# OS-specific
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================
+# Temporary files
+# ============================================
+*.tmp
+*.log
